@@ -17,3 +17,11 @@ h1 {
   margin-top : 3rem;
 
 }
+.options {
+  height : 15rem;
+  width : 15rem;
+  border-radius : 50%;
+  display : flex;
+  justify-content: center;
+  align-items : center;
+}
