@@ -9,3 +9,11 @@ h1 {
   height : 4rem;
   line-height : 4rem;
 }
+.all-options {
+  display : flex;
+  justify-content: center;
+  align-items: center;
+  gap : 5rem;
+  margin-top : 3rem;
+
+}
