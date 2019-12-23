@@ -36,3 +36,25 @@ img {
   background-color : black;
   cursor : pointer;
 }
+.score-board {
+  display : flex;
+  justify-content: center;
+  align-items: center;
+  font-size : 2rem;
+  gap : 20rem;
+  margin-top : 3rem;
+}
+#your-score , #comp-score {
+  font-size : 4rem;
+}
+#msg{
+  background-color : black;
+  color : white;
+  padding : 1rem;
+  font-size : 2rem;
+  display : inline;
+  border-radius : 1rem;
+}
+.msg-cont {
+    margin-top: 5rem;
+}
